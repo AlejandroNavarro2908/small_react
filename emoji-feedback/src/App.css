@@ -1,0 +1,30 @@
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+.feedback-list {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.feedback-item {
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.feedback-item:hover {
+  background-color: #f0f0f0;
+}
+
+.selected-feedback {
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
